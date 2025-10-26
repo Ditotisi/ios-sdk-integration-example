@@ -1,0 +1,11 @@
+framework module verihubsLite {
+  umbrella header "verihubsLite.h"
+  export *
+
+  module * { export * }
+}
+
+module verihubsLite.Swift {
+  header "verihubsLite-Swift.h"
+  requires objc
+}

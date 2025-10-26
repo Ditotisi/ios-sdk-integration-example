@@ -1,0 +1,915 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "verihubsLite",
+    "printedName": "verihubsLite",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "verihubsLite",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VerihubsListener",
+        "printedName": "VerihubsListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "addOnSuccessListener",
+            "printedName": "addOnSuccessListener(face:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Face",
+                "printedName": "verihubsLite.Face",
+                "usr": "s:12verihubsLite4FaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite16VerihubsListenerP012addOnSuccessD04faceyAA4FaceC_tF",
+            "mangledName": "$s12verihubsLite16VerihubsListenerP012addOnSuccessD04faceyAA4FaceC_tF",
+            "moduleName": "verihubsLite",
+            "genericSig": "<τ_0_0 where τ_0_0 : verihubsLite.VerihubsListener>",
+            "sugared_genericSig": "<Self where Self : verihubsLite.VerihubsListener>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addOnFailureListener",
+            "printedName": "addOnFailureListener(e:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite16VerihubsListenerP012addOnFailureD01eys5Error_p_tF",
+            "mangledName": "$s12verihubsLite16VerihubsListenerP012addOnFailureD01eys5Error_p_tF",
+            "moduleName": "verihubsLite",
+            "genericSig": "<τ_0_0 where τ_0_0 : verihubsLite.VerihubsListener>",
+            "sugared_genericSig": "<Self where Self : verihubsLite.VerihubsListener>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:12verihubsLite16VerihubsListenerP",
+        "mangledName": "$s12verihubsLite16VerihubsListenerP",
+        "moduleName": "verihubsLite",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VerihubsCore",
+        "printedName": "VerihubsCore",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(listener:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VerihubsCore",
+                "printedName": "verihubsLite.VerihubsCore",
+                "usr": "c:@M@verihubsLite@objc(cs)VerihubsCore"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VerihubsListener",
+                "printedName": "any verihubsLite.VerihubsListener",
+                "usr": "s:12verihubsLite16VerihubsListenerP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12verihubsLite12VerihubsCoreC8listenerAcA0C8Listener_p_tcfc",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC8listenerAcA0C8Listener_p_tcfc",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "detectFace",
+            "printedName": "detectFace(data:index:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC10detectFace4data5indexySo7UIImageC_SitF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC10detectFace4data5indexySo7UIImageC_SitF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detectBlurSelfie",
+            "printedName": "detectBlurSelfie()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC16detectBlurSelfieSdyF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC16detectBlurSelfieSdyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detectDarkSelfie",
+            "printedName": "detectDarkSelfie()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC16detectDarkSelfieSdyF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC16detectDarkSelfieSdyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detectGraySelfie",
+            "printedName": "detectGraySelfie()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC16detectGraySelfieSiyF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC16detectGraySelfieSiyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getSpoof",
+            "printedName": "getSpoof(index:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.Float]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC8getSpoof5indexSaySfGSi_tF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC8getSpoof5indexSaySfGSi_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detectAttribute",
+            "printedName": "detectAttribute()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC15detectAttributeSiyF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC15detectAttributeSiyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "analysis",
+            "printedName": "analysis(index:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC8analysis5indexSo7UIImageCSi_tF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC8analysis5indexSo7UIImageCSi_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getImage",
+            "printedName": "getImage(index:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC8getImage5indexSo7UIImageCSi_tF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC8getImage5indexSo7UIImageCSi_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deinitialization",
+            "printedName": "deinitialization()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite12VerihubsCoreC16deinitializationyyF",
+            "mangledName": "$s12verihubsLite12VerihubsCoreC16deinitializationyyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VerihubsCore",
+                "printedName": "verihubsLite.VerihubsCore",
+                "usr": "c:@M@verihubsLite@objc(cs)VerihubsCore"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@verihubsLite@objc(cs)VerihubsCore(im)init",
+            "mangledName": "$s12verihubsLite12VerihubsCoreCACycfc",
+            "moduleName": "verihubsLite",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@verihubsLite@objc(cs)VerihubsCore",
+        "mangledName": "$s12verihubsLite12VerihubsCoreC",
+        "moduleName": "verihubsLite",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "verihubsLite",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Face",
+        "printedName": "Face",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Face",
+                "printedName": "verihubsLite.Face",
+                "usr": "s:12verihubsLite4FaceC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12verihubsLite4FaceCACycfc",
+            "mangledName": "$s12verihubsLite4FaceCACycfc",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "setHeadEulerAngleX",
+            "printedName": "setHeadEulerAngleX(rotX:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18setHeadEulerAngleX4rotXySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC18setHeadEulerAngleX4rotXySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setHeadEulerAngleY",
+            "printedName": "setHeadEulerAngleY(rotY:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18setHeadEulerAngleY4rotYySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC18setHeadEulerAngleY4rotYySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setHeadEulerAngleZ",
+            "printedName": "setHeadEulerAngleZ(rotZ:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18setHeadEulerAngleZ4rotZySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC18setHeadEulerAngleZ4rotZySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setBoundingBox",
+            "printedName": "setBoundingBox(bounds:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "CoreFoundation.CGRect?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGRect",
+                    "printedName": "CoreFoundation.CGRect",
+                    "usr": "c:@S@CGRect"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC14setBoundingBox6boundsySo6CGRectVSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC14setBoundingBox6boundsySo6CGRectVSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLeftEyeOpenProbability",
+            "printedName": "setLeftEyeOpenProbability(leftEyeOpenProb:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC25setLeftEyeOpenProbability04leftfG4ProbySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC25setLeftEyeOpenProbability04leftfG4ProbySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setRightEyeOpenProbability",
+            "printedName": "setRightEyeOpenProbability(righEyeOpenProb:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC26setRightEyeOpenProbability04righfG4ProbySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC26setRightEyeOpenProbability04righfG4ProbySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setMouthOpenProbability",
+            "printedName": "setMouthOpenProbability(mouthOpenProb:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC23setMouthOpenProbability05mouthF4ProbySfSg_tF",
+            "mangledName": "$s12verihubsLite4FaceC23setMouthOpenProbability05mouthF4ProbySfSg_tF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getHeadEulerAngleX",
+            "printedName": "getHeadEulerAngleX()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18getHeadEulerAngleXSfyF",
+            "mangledName": "$s12verihubsLite4FaceC18getHeadEulerAngleXSfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getHeadEulerAngleY",
+            "printedName": "getHeadEulerAngleY()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18getHeadEulerAngleYSfyF",
+            "mangledName": "$s12verihubsLite4FaceC18getHeadEulerAngleYSfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getHeadEulerAngleZ",
+            "printedName": "getHeadEulerAngleZ()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC18getHeadEulerAngleZSfyF",
+            "mangledName": "$s12verihubsLite4FaceC18getHeadEulerAngleZSfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getBoundingBox",
+            "printedName": "getBoundingBox()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC14getBoundingBoxSo6CGRectVyF",
+            "mangledName": "$s12verihubsLite4FaceC14getBoundingBoxSo6CGRectVyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLeftEyeOpenProbability",
+            "printedName": "getLeftEyeOpenProbability()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC25getLeftEyeOpenProbabilitySfyF",
+            "mangledName": "$s12verihubsLite4FaceC25getLeftEyeOpenProbabilitySfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getRightEyeOpenProbability",
+            "printedName": "getRightEyeOpenProbability()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC26getRightEyeOpenProbabilitySfyF",
+            "mangledName": "$s12verihubsLite4FaceC26getRightEyeOpenProbabilitySfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getMouthOpenProbability",
+            "printedName": "getMouthOpenProbability()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12verihubsLite4FaceC23getMouthOpenProbabilitySfyF",
+            "mangledName": "$s12verihubsLite4FaceC23getMouthOpenProbabilitySfyF",
+            "moduleName": "verihubsLite",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:12verihubsLite4FaceC",
+        "mangledName": "$s12verihubsLite4FaceC",
+        "moduleName": "verihubsLite",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

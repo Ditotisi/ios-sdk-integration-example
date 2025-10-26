@@ -1,0 +1,6 @@
+framework module Pods_Verihubs_SDK_Integration_Example {
+  umbrella header "Pods-Verihubs SDK Integration Example-umbrella.h"
+
+  export *
+  module * { export * }
+}
