@@ -1,0 +1,461 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-4.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target arm64-apple-ios10.0 -enable-objc-interop -enable-library-evolution -swift-version 4.2 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name genericApi
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+import AVFoundation
+import CommonCrypto
+import DeveloperToolsSupport
+import Foundation
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import genericApi
+import verihubsLite
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class VerihubsImageAsset : ObjectiveC.NSObject {
+  @objc public static func getInstance() -> genericApi.VerihubsImageAsset
+  @objc final public func getAssetBundleID() -> Swift.String
+  @objc final public func setAssetBundleID(assetBundleID: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookLeft() -> Swift.String
+  @objc final public func setLookLeft(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookRight() -> Swift.String
+  @objc final public func setLookRight(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookStraight() -> Swift.String
+  @objc final public func setLookStraight(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getOpenMouth() -> Swift.String
+  @objc final public func setOpenMouth(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getEyeBlink() -> Swift.String
+  @objc final public func setEyeBlink(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLivenessBackButton() -> Swift.String
+  @objc final public func setLivenessBackButton(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningBlurDark() -> Swift.String
+  @objc final public func setWarningBlurDark(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningSunglasses() -> Swift.String
+  @objc final public func setWarningSunglasses(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningMask() -> Swift.String
+  @objc final public func setWarningMask(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningFaceTooFar() -> Swift.String
+  @objc final public func setWarningFaceTooFar(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningFaceTooNear() -> Swift.String
+  @objc final public func setWarningFaceTooNear(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningProcessing() -> Swift.String
+  @objc final public func setWarningProcessing(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getStartInstructions() -> Swift.String
+  @objc final public func setStartInstructions(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getSliderImage1() -> Swift.String
+  @objc final public func setSliderImage1(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getSliderImage2() -> Swift.String
+  @objc final public func setSliderImage2(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getSliderImage3() -> Swift.String
+  @objc final public func setSliderImage3(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getSliderImage4() -> Swift.String
+  @objc final public func setSliderImage4(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getSliderBackButton() -> Swift.String
+  @objc final public func setSliderBackButton(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookLeftImageUrl() -> Foundation.Data
+  @objc final public func setLookLeftGifImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookRightImageUrl() -> Foundation.Data
+  @objc final public func setLookRightImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getLookStraightImageUrl() -> Foundation.Data
+  @objc final public func setLookStraightImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getOpenMouthImageUrl() -> Foundation.Data
+  @objc final public func setOpenMouthImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getEyeBlinkImageUrl() -> Foundation.Data
+  @objc final public func setEyeBlinkImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningBlurDarkImageUrl() -> Foundation.Data
+  @objc final public func setWarningBlurDarkImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningMaskImageUrl() -> Foundation.Data
+  @objc final public func setWarningMaskImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningSunglassesImageUrl() -> Foundation.Data
+  @objc final public func setWarningSunglassesImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningFaceTooFarImageUrl() -> Foundation.Data
+  @objc final public func setWarningFaceTooFarImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningFaceTooNearImageUrl() -> Foundation.Data
+  @objc final public func setWarningFaceTooNearImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getWarningProcessingImageUrl() -> Foundation.Data
+  @objc final public func setWarningProcessingImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getStartInstructionsImageUrl() -> Foundation.Data
+  @objc final public func setStartInstructionsImageUrl(url: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func getNoLivenessBackButton() -> Swift.String
+  @objc final public func setNoLivenessBackButton(image: Swift.String) -> genericApi.VerihubsImageAsset
+  @objc final public func download()
+  @objc deinit
+}
+extension genericApi.VerihubsImageAsset {
+  final public func setCustomAsset(assetName: Swift.String) -> UIKit.UIImage?
+}
+@_hasMissingDesignatedInitializers public class FaceProximityState {
+  @objc deinit
+}
+@objc public enum VerihubsConfig : Swift.Int {
+  case TIMEOUT_FAST
+  case TIMEOUT_MEDIUM
+  case TIMEOUT_SLOW
+  public var timeout: Swift.Int {
+    get
+  }
+  public func getTimeout() -> Swift.Int
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class VerihubsAsset : ObjectiveC.NSObject {
+  @objc public static func getInstance() -> genericApi.VerihubsAsset
+  @objc final public func getLivenessBackgroundColor() -> UIKit.UIColor
+  @objc final public func setLivenessBackgroundColor(color: UIKit.UIColor)
+  @objc final public func getLivenessInvertedCircleColor() -> UIKit.UIColor
+  @objc final public func setLivenessInvertedCircleColor(color: UIKit.UIColor)
+  @objc final public func getLivenessProgressColor() -> UIKit.UIColor
+  @objc final public func setLivenessProgressColor(color: UIKit.UIColor)
+  @objc final public func getLivenessWarningTextColor() -> UIKit.UIColor
+  @objc final public func setLivenessWarningTextColor(color: UIKit.UIColor)
+  @objc final public func getLivenessProcessingTextColor() -> UIKit.UIColor
+  @objc final public func setLivenessProcessingTextColor(color: UIKit.UIColor)
+  @objc final public func getLivenessBottomLayoutInstructionsColor() -> UIKit.UIColor
+  @objc final public func setLivenessBottomLayoutInstructionsColor(color: UIKit.UIColor)
+  @objc final public func getLivenessInstructionsTextColor() -> UIKit.UIColor
+  @objc final public func setLivenessInstructionsTextColor(color: UIKit.UIColor)
+  @objc final public func setNoLivenessInvertedCircleFaceDetected(color: UIKit.UIColor)
+  @objc final public func getNoLivenessInvertedCircleFaceDetected() -> UIKit.UIColor
+  @objc final public func setNoLivenessBackgroundColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessBackgroundColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessInvertedCircleFaceNotDetected(color: UIKit.UIColor)
+  @objc final public func getNoLivenessInvertedCircleFaceNotDetected() -> UIKit.UIColor
+  @objc final public func setNoLivenessButtonTakeSelfieFaceColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessButtonTakeSelfieFaceColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessButtonTakeSelfieNoFaceColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessButtonTakeSelfieNoFaceColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessButtonContinueColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessButtonContinueColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessButtonRepeatSelfieColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessButtonRepeatSelfieColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessButtonBorderRepeatSelfieColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessButtonBorderRepeatSelfieColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessTakeSelfieButtonFaceTextColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessTakeSelfieButtonFaceTextColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessTakeSelfieButtonNoFaceTextColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessTakeSelfieButtonNoFaceTextColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessContinueButtonTextColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessContinueButtonTextColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessRepeatButtonTextColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessRepeatButtonTextColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessInstructionsTextFaceColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessInstructionsTextFaceColor() -> UIKit.UIColor
+  @objc final public func setNoLivenessInstructionsTextNoFaceColor(color: UIKit.UIColor)
+  @objc final public func getNoLivenessInstructionsTextNoFaceColor() -> UIKit.UIColor
+  @objc final public func setFontFamilyAsset(fontFamily: Swift.String)
+  @objc final public func getFontFamilyAsset() -> Swift.String
+  @objc final public func setLivenessTextSize(textSize: Swift.Float)
+  @objc final public func getLivenessTextSize() -> Swift.Float
+  @objc final public func setNoLivenessInstructionTextSize(textSize: Swift.Float)
+  @objc final public func getNoLivenessInstructionTextSize() -> Swift.Float
+  @objc final public func setTakeSelfieButtonTextSize(textSize: Swift.Float)
+  @objc final public func getTakeSelfieButtonTextSize() -> Swift.Float
+  @objc final public func setContinueButtonTextSize(textSize: Swift.Float)
+  @objc final public func getContinueButtonTextSize() -> Swift.Float
+  @objc final public func setRepeatButtonTextSize(textSize: Swift.Float)
+  @objc final public func getRepeatButtonTextSize() -> Swift.Float
+  @objc final public func setStartInstructionsTextColor(color: UIKit.UIColor)
+  @objc final public func getStartInstructionsTextColor() -> UIKit.UIColor
+  @objc final public func setStartInstructionsTextSize(textSize: Swift.Float)
+  @objc final public func getStartInstructionsTextSize() -> Swift.Float
+  @objc final public func getSliderBackgroundColor() -> UIKit.UIColor
+  @objc final public func setSliderBackgroundColor(color: UIKit.UIColor)
+  @objc final public func getSliderNextButtonColor() -> UIKit.UIColor
+  @objc final public func setSliderNextButtonColor(color: UIKit.UIColor)
+  @objc final public func getSliderPreviousBorderColor() -> UIKit.UIColor
+  @objc final public func setSliderPreviousBorderColor(color: UIKit.UIColor)
+  @objc final public func getSliderPreviousButtonColor() -> UIKit.UIColor
+  @objc final public func setSliderPreviousButtonColor(color: UIKit.UIColor)
+  @objc final public func getSliderCurrentPageColor() -> UIKit.UIColor
+  @objc final public func setSliderCurrentPageColor(color: UIKit.UIColor)
+  @objc final public func getSliderTintPageColor() -> UIKit.UIColor
+  @objc final public func setSliderTintPageColor(color: UIKit.UIColor)
+  @objc final public func getSliderTitleTextColor() -> UIKit.UIColor
+  @objc final public func setSliderTitleTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderDescriptionTextColor() -> UIKit.UIColor
+  @objc final public func setSliderDescriptionTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderInstructionTextColor() -> UIKit.UIColor
+  @objc final public func setSliderInstructionTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderNextButtonTextColor() -> UIKit.UIColor
+  @objc final public func setSliderNextButtonTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderPreviousButtonTextColor() -> UIKit.UIColor
+  @objc final public func setSliderPreviousButtonTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderPressedFinalNextButtonColor() -> UIKit.UIColor
+  @objc final public func setSliderPressedFinalNextButtonColor(color: UIKit.UIColor)
+  @objc final public func getSliderPressedFinalNextButtonTextColor() -> UIKit.UIColor
+  @objc final public func setSliderPressedFinalNextButtonTextColor(color: UIKit.UIColor)
+  @objc final public func getSliderTitleTextSize() -> Swift.Float
+  @objc final public func setSliderTitleTextSize(size: Swift.Float)
+  @objc final public func getSliderDescriptionTextSize() -> Swift.Float
+  @objc final public func setSliderDescriptionTextSize(size: Swift.Float)
+  @objc final public func getSliderInstructionTextSize() -> Swift.Float
+  @objc final public func setSliderInstructionTextSize(size: Swift.Float)
+  @objc final public func getSliderNextButtonTextSize() -> Swift.Float
+  @objc final public func setSliderNextButtonTextSize(size: Swift.Float)
+  @objc final public func getSliderPreviousButtonTextSize() -> Swift.Float
+  @objc final public func setSliderPreviousButtonTextSize(size: Swift.Float)
+  @objc final public func getSliderPressedFinalNextButtonTextSize() -> Swift.Float
+  @objc final public func setSliderPressedFinalNextButtonTextSize(size: Swift.Float)
+  @objc final public func setLookStraightSound(sound: Swift.String)
+  @objc final public func getLookStraightSound() -> Swift.String?
+  @objc final public func setLookRightSound(sound: Swift.String)
+  @objc final public func getLookRightSound() -> Swift.String?
+  @objc final public func setLookLeftSound(sound: Swift.String)
+  @objc final public func getLookLeftSound() -> Swift.String?
+  @objc final public func setOpenMouthSound(sound: Swift.String)
+  @objc final public func getOpenMouthSound() -> Swift.String?
+  @objc final public func setEyeBlinkSound(sound: Swift.String)
+  @objc final public func getEyeBlinkSound() -> Swift.String?
+  @objc final public func setWarningBlurDarkSound(sound: Swift.String)
+  @objc final public func getWarningBlurDarkSound() -> Swift.String?
+  @objc final public func setWarningMaskSound(sound: Swift.String)
+  @objc final public func getWarningMaskSound() -> Swift.String?
+  @objc final public func setWarningSunglassSound(sound: Swift.String)
+  @objc final public func getWarningSunglassSound() -> Swift.String?
+  @objc final public func setWarningFaceTooFarSound(sound: Swift.String)
+  @objc final public func getWarningFaceTooFarSound() -> Swift.String?
+  @objc final public func setWarningFaceTooNearSound(sound: Swift.String)
+  @objc final public func getWarningFaceTooNearSound() -> Swift.String?
+  @objc final public func setStartInstructionsSound(sound: Swift.String)
+  @objc final public func getStartInstructionsSound() -> Swift.String?
+  @objc deinit
+}
+@objc public class VerihubsInput : ObjectiveC.NSObject {
+  convenience public init(instruction: genericApi.VerihubsEnum, minFrameCount: Swift.Int, time: Swift.Int, saveCheck: Swift.Bool)
+  public init(instruction: genericApi.VerihubsEnum, minFrameCount: Swift.Int, time: Swift.Int, saveCheck: Swift.Bool, spoofCheck: Swift.Bool?, attributeCheck: Swift.Bool?, blurCheck: Swift.Bool?, darkCheck: Swift.Bool?, grayCheck: Swift.Bool?)
+  public func getInstruction() -> genericApi.VerihubsEnum
+  public func getTime() -> Swift.Int
+  public func getMinFrameCount() -> Swift.Int
+  public func isSaveCheck() -> Swift.Bool
+  public func isSpoofCheck() -> Swift.Bool
+  public func isAttributeCheck() -> Swift.Bool
+  public func isBlurCheck() -> Swift.Bool
+  public func isDarkCheck() -> Swift.Bool
+  public func isGrayCheck() -> Swift.Bool
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class Threshold {
+  public static let connectedCompThreshold: Swift.Int
+  public static let spoofThreshold: Swift.Float
+  public static let mainThreshold: Swift.Float
+  public static let borderThreshold: Swift.Float
+  public static let blurThreshold: Swift.Double
+  public static let darkThreshold: Swift.Double
+  public static let eyeOpenedThreshold: Swift.Float
+  public static let mouthClosedThreshold: Swift.Float
+  public static let lookLeftThreshold: Swift.Float
+  public static let lookRightThreshold: Swift.Float
+  public static let lookStraightUpperXThreshold: Swift.Float
+  public static let lookStraightLowerXThreshold: Swift.Float
+  public static let lookStraightUpperYThreshold: Swift.Float
+  public static let lookStraightLowerYThreshold: Swift.Float
+  public static let lookStraightUpperZThreshold: Swift.Float
+  public static let lookStraightLowerZThreshold: Swift.Float
+  public static let lookUpThreshold: Swift.Float
+  public static let lookDownThreshold: Swift.Float
+  public static let tiltLeftThreshold: Swift.Float
+  public static let tiltRightThreshold: Swift.Float
+  public static let eyeClosedThreshold: Swift.Float
+  public static let mouthOpenedThreshold: Swift.Float
+  public static let faceTooFarThreshold: Swift.Float
+  public static let faceTooNearThreshold: Swift.Float
+  public static let faceDistanceOkayLower: Swift.Float
+  public static let faceDistanceOkayUpper: Swift.Float
+  @objc deinit
+}
+@objc public protocol VerihubsDelegate {
+  @objc func onActivityResult(responseResult: [Swift.AnyHashable : Any])
+}
+@_inheritsConvenienceInitializers @objc public class VerihubsSDK : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  @objc public func setMetaParameter(parameter: [Swift.String : Any])
+  @objc public func setMetaParameterDeepfake(parameter: [Swift.String : Any])
+  @objc public func setStartDisruptDelay(delay: Swift.Double)
+  @objc public func setDismissSliderCallback(delegate: any genericApi.SliderDelegate)
+  @objc public func licenseCheck(licenseId: Swift.String, publicKeyString: Swift.String, completionHandler: @escaping (_ licenseCondition: Swift.String) -> Swift.Void)
+  @objc public func takeSelfie(viewController: UIKit.UIViewController, delegate: any genericApi.VerihubsDelegate)
+  @objc public func showBackButtonInstruction(flag: Swift.Bool)
+  @objc public func showInstructions(flag: Swift.Bool)
+  @objc public func verifyLiveness(viewController: UIKit.UIViewController, delegate: any genericApi.VerihubsDelegate)
+  @objc public func setEncryptionFailMsg(message: Swift.String)
+  @objc public func handleEncryptionFailure(flag: Swift.Bool)
+  @objc public func setCredentials(appId: Swift.String, apiKey: Swift.String)
+  @objc public func setProxy(licenseProxy: Swift.String, livenessProxy: Swift.String, secProxy: Swift.String)
+  @objc public func setAllowInvalidCertificateLiveness(allowInvalidCertificateLiveness: Swift.Bool)
+  @objc public func setAllowInvalidCertificateLicense(allowInvalidCertificateLicense: Swift.Bool)
+  @objc public func setAllowInvalidCertificateEncryption(allowInvalidCertificateEncryption: Swift.Bool)
+  @objc public func setAllowInvalidCertificateDeepfake(allowInvalidCertificateDeepfake: Swift.Bool)
+  @objc public func useVoiceInstruction(useVoiceInstruction: Swift.Bool, soundLoop: Swift.Bool)
+  @objc public func setTimeout(timeoutConfig: genericApi.VerihubsConfig)
+  @objc public func setTimeoutManual(timeout: Swift.Int)
+  @objc public func setLicenseHeaders(headers: [Swift.String : Swift.String]?)
+  @objc public func setFaceHeaders(headers: [Swift.String : Swift.String]?)
+  @objc public func setDeepfakeHeaders(headers: [Swift.String : Swift.String]?)
+  @objc public func setEncryptionHeaders(headers: [Swift.String : Swift.String]?)
+  @objc public func deepfakeDetection(isUseDeepfakeDet: Swift.Bool, isDeepfakeOnly: Swift.Bool)
+  @objc public func setDeepfakeProxy(proxy: Swift.String)
+  @objc deinit
+}
+extension genericApi.VerihubsSDK : Foundation.URLSessionDelegate {
+  @objc dynamic public func urlSession(_ session: Foundation.URLSession, didReceive challenge: Foundation.URLAuthenticationChallenge, completionHandler: @escaping (Foundation.URLSession.AuthChallengeDisposition, Foundation.URLCredential?) -> Swift.Void)
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class VerihubsString : ObjectiveC.NSObject {
+  @objc public static func getInstance() -> genericApi.VerihubsString
+  @objc final public func getHeadLookLeftInstruction() -> Swift.String
+  @objc final public func setHeadLookLeftInstruction(text: Swift.String)
+  @objc final public func getHeadLookRightInstruction() -> Swift.String
+  @objc final public func setHeadLookRightInstruction(text: Swift.String)
+  @objc final public func getHeadLookStraightInstruction() -> Swift.String
+  @objc final public func setHeadLookStraightInstruction(text: Swift.String)
+  @objc final public func getMouthOpenInstruction() -> Swift.String
+  @objc final public func setMouthOpenInstruction(text: Swift.String)
+  @objc final public func getEyeBlinkInstruction() -> Swift.String
+  @objc final public func setEyeBlinkInstruction(text: Swift.String)
+  @objc final public func getRemoveMaskWarning() -> Swift.String
+  @objc final public func setRemoveMaskWarning(text: Swift.String)
+  @objc final public func getRemoveSunglassesWarning() -> Swift.String
+  @objc final public func setRemoveSunglassesWarning(text: Swift.String)
+  @objc final public func getBlurDarkDetectedWarning() -> Swift.String
+  @objc final public func setBlurDarkDetectedWarning(text: Swift.String)
+  @objc final public func getFaceTooFarWarning() -> Swift.String
+  @objc final public func setFaceTooFarWarning(text: Swift.String)
+  @objc final public func getNoLivenessInstruction() -> Swift.String
+  @objc final public func setNoLivenessInstruction(text: Swift.String)
+  @objc final public func getNoLivenessButton() -> Swift.String
+  @objc final public func setNoLivenessButton(text: Swift.String)
+  @objc final public func getNoLivenessNoFace() -> Swift.String
+  @objc final public func setNoLivenessNoFace(text: Swift.String)
+  @objc final public func getNoLivenessContinue() -> Swift.String
+  @objc final public func setNoLivenessContinue(text: Swift.String)
+  @objc final public func getNoLivenessRepeat() -> Swift.String
+  @objc final public func setNoLivenessRepeat(text: Swift.String)
+  @objc final public func getNoLivenessMaskDetectedWarning() -> Swift.String
+  @objc final public func setNoLivenessMaskDetectedWarning(text: Swift.String)
+  @objc final public func getNoLivenessSunglassesDetectedWarning() -> Swift.String
+  @objc final public func setNoLivenessSunglassesDetectedWarning(text: Swift.String)
+  @objc final public func getNoLivenessBlurDarkDetectedWarning() -> Swift.String
+  @objc final public func setNoLivenessBlurDarkDetectedWarning(text: Swift.String)
+  @objc final public func getNoLivenessFaceTooFarWarning() -> Swift.String
+  @objc final public func setNoLivenessFaceTooFarWarning(text: Swift.String)
+  @objc final public func setStartInstructionsText(text: Swift.String)
+  @objc final public func getStartInstructionsText() -> Swift.String
+  @objc final public func getFaceTooNearWarning() -> Swift.String
+  @objc final public func setFaceTooNearWarning(text: Swift.String)
+  @objc final public func getNoLivenessFaceTooNearWarning() -> Swift.String
+  @objc final public func setNoLivenessFaceTooNearWarning(text: Swift.String)
+  @objc final public func getNoLivenessFaceNotReady() -> Swift.String
+  @objc final public func setNoLivenessFaceNotReady(text: Swift.String)
+  @objc final public func getSliderTitle() -> Swift.String
+  @objc final public func setSliderTitle(text: Swift.String)
+  @objc final public func getSliderDescription() -> Swift.String
+  @objc final public func setSliderDescription(text: Swift.String)
+  @objc final public func getSliderInstruction1() -> Swift.String
+  @objc final public func setSliderInstruction1(text: Swift.String)
+  @objc final public func getSliderInstruction2() -> Swift.String
+  @objc final public func setSliderInstruction2(text: Swift.String)
+  @objc final public func getSliderInstruction3() -> Swift.String
+  @objc final public func setSliderInstruction3(text: Swift.String)
+  @objc final public func getSliderInstruction4() -> Swift.String
+  @objc final public func setSliderInstruction4(text: Swift.String)
+  @objc final public func getSliderNextButtonText() -> Swift.String
+  @objc final public func setSliderNextButtonText(text: Swift.String)
+  @objc final public func getSliderFinalNextButtonText() -> Swift.String
+  @objc final public func setSliderFinalNextButtonText(text: Swift.String)
+  @objc final public func getSliderPressedFinalNextButtonText() -> Swift.String
+  @objc final public func setSliderPressedFinalNextButtonText(text: Swift.String)
+  @objc final public func getSliderPreviousButtonText() -> Swift.String
+  @objc final public func setSliderPreviousButtonText(text: Swift.String)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class Logs {
+  public func resetValue()
+  public func updateFaceValue(value: verihubsLite.Face?, faceCheckWarning: genericApi.VerihubsEnum)
+  public func updateAttributeValue(value: Swift.Int)
+  public func updateBlurValue(value: Swift.Double)
+  public func updateDarkValue(value: Swift.Double)
+  public func generateConfigLogs(config: genericApi.ConfigObject)
+  public func mergeFrameLogs()
+  public func generateFrameLogs(timestamp: Swift.String?, instruction: Swift.String)
+  public func generateOutputLogs(status: Swift.String, extendedInformation: Swift.String, sessionId: Swift.String)
+  public func getLogsContent() -> [Swift.String : Any]
+  @objc deinit
+}
+@objc public protocol SliderDelegate {
+  @objc func sliderBackPressed()
+}
+public enum VerihubsEnum : Swift.String {
+  case SUCCESS
+  case BLUR_DETECTED
+  case DARK_DETECTED
+  case MASK_DETECTED
+  case SUNGLASSES_DETECTED
+  case EYE_CLOSED_WARNING
+  case MOUTH_OPENED_WARNING
+  case INSTRUCTION_WRONG
+  case FACE_TOO_FAR
+  case FACE_TOO_NEAR
+  case FACE_NOT_IN_CIRCLE
+  case HEAD_LOOK_LEFT
+  case HEAD_LOOK_RIGHT
+  case HEAD_LOOK_STRAIGHT
+  case HEAD_LOOK_STRAIGHT_TRIAL
+  case HEAD_LOOK_UP
+  case HEAD_LOOK_DOWN
+  case HEAD_TILT_LEFT
+  case HEAD_TILT_RIGHT
+  case MOUTH_OPENED
+  case BOTH_EYES_CLOSED
+  case PROCESS_SUCCESS
+  case PROCESS_TIMEOUT
+  case PROCESS_FAILED
+  case PROCESS_FAILED_2
+  case PROCESS_CANCELLED
+  case PROCESS_DISRUPTED
+  case DEFAULT
+  case FACE_DETECTED
+  case FACE_NOT_DETECTED
+  case START_INSTRUCTION
+  case FIRST_SLIDER
+  case SECOND_SLIDER
+  case THIRD_SLIDER
+  case FOURTH_SLIDER
+  case BLUR_DARK_DETECTED
+  case LIVENESS
+  case NO_LIVENESS
+  case LICENSE_CHECK_INTERNET_ERROR
+  case LICENSE_CHECK_INVALID
+  case LICENSE_CHECK_SUCCESS
+  case LICENSE_CHECK_UNDEFINED_ERROR
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class ConfigObject {
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class KeyHelper : ObjectiveC.NSObject {
+  @objc public static func getInstance() -> genericApi.KeyHelper
+  @objc public func getEnckStr() -> Swift.String?
+  @objc public func setEnckStr(_ enck: Swift.String?)
+  @objc public func getEnck() -> Foundation.Data?
+  @objc public func setEnck(_ enck: Foundation.Data?)
+  @objc public func getSid() -> Swift.String?
+  @objc public func setSid(_ sid: Swift.String?)
+  @objc deinit
+}
+extension UIKit.UIDevice {
+  @_Concurrency.MainActor @preconcurrency public static let modelName: Swift.String
+}
+extension genericApi.VerihubsConfig : Swift.Equatable {}
+extension genericApi.VerihubsConfig : Swift.Hashable {}
+extension genericApi.VerihubsConfig : Swift.RawRepresentable {}
+extension genericApi.VerihubsEnum : Swift.Equatable {}
+extension genericApi.VerihubsEnum : Swift.Hashable {}
+extension genericApi.VerihubsEnum : Swift.RawRepresentable {}

@@ -1,0 +1,11 @@
+framework module genericApi {
+  umbrella header "genericApi.h"
+  export *
+
+  module * { export * }
+}
+
+module genericApi.Swift {
+  header "genericApi-Swift.h"
+  requires objc
+}

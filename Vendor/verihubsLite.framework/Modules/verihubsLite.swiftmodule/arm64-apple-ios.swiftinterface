@@ -1,0 +1,46 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target arm64-apple-ios9.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name verihubsLite
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import verihubsLite
+public protocol VerihubsListener {
+  func addOnSuccessListener(face: verihubsLite.Face)
+  func addOnFailureListener(e: any Swift.Error)
+}
+@objc public class VerihubsCore : ObjectiveC.NSObject {
+  public init(listener: any verihubsLite.VerihubsListener)
+  public func detectFace(data: UIKit.UIImage, index: Swift.Int)
+  public func detectBlurSelfie() -> Swift.Double
+  public func detectDarkSelfie() -> Swift.Double
+  public func detectGraySelfie() -> Swift.Int
+  public func getSpoof(index: Swift.Int) -> [Swift.Float]
+  public func detectAttribute() -> Swift.Int
+  public func analysis(index: Swift.Int) -> UIKit.UIImage
+  public func getImage(index: Swift.Int) -> UIKit.UIImage
+  public func deinitialization()
+  @objc deinit
+}
+public class Face {
+  public init()
+  public func setHeadEulerAngleX(rotX: Swift.Float!)
+  public func setHeadEulerAngleY(rotY: Swift.Float!)
+  public func setHeadEulerAngleZ(rotZ: Swift.Float!)
+  public func setBoundingBox(bounds: CoreFoundation.CGRect!)
+  public func setLeftEyeOpenProbability(leftEyeOpenProb: Swift.Float!)
+  public func setRightEyeOpenProbability(righEyeOpenProb: Swift.Float!)
+  public func setMouthOpenProbability(mouthOpenProb: Swift.Float!)
+  public func getHeadEulerAngleX() -> Swift.Float
+  public func getHeadEulerAngleY() -> Swift.Float
+  public func getHeadEulerAngleZ() -> Swift.Float
+  public func getBoundingBox() -> CoreFoundation.CGRect
+  public func getLeftEyeOpenProbability() -> Swift.Float
+  public func getRightEyeOpenProbability() -> Swift.Float
+  public func getMouthOpenProbability() -> Swift.Float
+  @objc deinit
+}
