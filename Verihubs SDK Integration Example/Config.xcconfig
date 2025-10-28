@@ -8,6 +8,6 @@
 // Configuration settings file format documentation can be found at:
 // https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
 
-PROXY_URL=03931d3a140d.ngrok-free.app
-LICENSE_ID=84ead8f6-5d3a-44b1-bf2e-3d10730c75fd
-LICENSE_KEY=-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArDPFfvvGZNy1GtpanOE7\\nJg0VJaGznq2Jfr0p+qSSxaSNuYy79ZXojiVTFp8SXy80rrQ3HClXI84IPCpjHF2y\\nxEAwD+r8dL20bNgVlOUvuuRGdUXzSm7oXV1U80nRtIbwYkHV0JSNXaIWR0Rxqc/o\\nIwAxiq1K3wvdeRVbsMfl7yIRfHlhRixGC0CUxxT3ZVtbKLUV3Ph1Si5KvZZjtj/+\\nZ9pgtJ7AY7WTcfU9fNDIajL/Ik72iSLifgx9GXLrJFnAwQ23i2H2JQ6X8NtaV9Gn\\n4qUyr0SL9w7nqAU+hqUw+PYQOSrVvJuQFcZDKSg1YlCRJo3vNLxeSBeKLIQ4mpw3\\n9wIDAQAB\\n-----END PUBLIC KEY-----\\n
+PROXY_URL=
+LICENSE_ID=
+LICENSE_KEY=
